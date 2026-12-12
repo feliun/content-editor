@@ -112,7 +112,7 @@ content-editor/
 ├── config/              content-settings.yaml.example, publishing.yaml.example, locales.yaml
 ├── providers/           Pluggable publishing back-ends (Taplio reference)
 ├── references/          Voice and craft references (Signal example, replace with your own)
-├── skills/              business-writing-feedback, publish, analytics, manifest-resolver
+├── skills/              business-writing-feedback, publish, analytics, manifest-resolver, x-article-writing
 ├── CLAUDE.md            Plugin-level directives (loaded into every session)
 └── README.md            This file
 ```
