@@ -7,6 +7,7 @@ An opinionated writing partner for [Claude Code](https://claude.com/claude-code)
 - **`/create-linkedin-content`** — generate a full week of LinkedIn posts (Mon-Fri), analytics-informed, sourced from your wiki / notes folder.
 - **`/create-newsletter`** — generate a single newsletter edition, 1000-2000 words, pillar-aligned.
 - **`/critique`** — score any text on 8 craft dimensions, flag fatal violations, propose cuts and a rewrite.
+- **`x-article-writing` skill** — step-by-step coach for long-form essays (X Articles first), built on Julian Shapiro's writing guide. It proposes steps, options and structure; you write the prose; it gives feedback when you ask.
 - **Pluggable publishing.** A small provider contract under `providers/` lets you wire any back-end (Taplio ships as the reference; Buffer, Hootsuite, the LinkedIn API, etc., are easy to add).
 - **Multi-layer config.** Drop overrides in `$WORKSPACE/.content-editor/`, in your Obsidian-style vault, in the workspace's `references/` folder, or rely on plugin defaults. Resolved per-key via `commands/manifest.yaml`.
 - **Multilingual.** English by default; Spanish and Portuguese ship out of the box; arbitrary languages pass through with a one-line addition to `config/locales.yaml`.
